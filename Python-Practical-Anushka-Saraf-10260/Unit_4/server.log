@@ -1,0 +1,20 @@
+2026-12-01 09:00:00 INFO Server started successfully
+2026-12-01 09:05:00 INFO User login completed
+2026-12-01 09:07:00 WARNING High memory usage detected
+2026-12-01 09:10:00 ERROR Database connection failed
+2026-12-01 09:12:00 INFO Retrying database connection
+2026-12-01 09:15:00 INFO Database connection restored
+2026-12-01 09:20:00 WARNING CPU usage is high
+2026-12-01 09:25:00 INFO Backup process started
+2026-12-01 09:30:00 INFO Backup process completed
+2026-12-01 09:35:00 ERROR File permission denied
+2026-12-01 09:40:00 INFO User logout completed
+2026-12-01 09:45:00 WARNING Disk space is low
+2026-12-01 09:50:00 INFO Cleanup process started
+2026-12-01 09:55:00 INFO Cleanup process completed
+2026-12-01 10:00:00 ERROR Network timeout occurred
+2026-12-01 10:05:00 INFO Network service restarted
+2026-12-01 10:10:00 INFO Health check passed
+2026-12-01 10:15:00 WARNING Slow response detected
+2026-12-01 10:20:00 INFO Server monitoring active
+2026-12-01 10:25:00 ERROR Authentication service unavailable
